@@ -1,2 +1,3 @@
-# AP1-TextEditor
-Java Swing text editor and NetBeans Matisse form
+# TextEditor
+
+Версия feature/texteditor-ui. Для запуска нужен JDK 17 или новее. Откройте pom.xml в NetBeans или выполните mvn compile exec:java.
